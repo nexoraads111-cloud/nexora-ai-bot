@@ -1,0 +1,143 @@
+{
+  "_comment": "Редактируемые данные студии. Тексты, услуги и цены взяты с сайта sajtor.com (sajtor/components/i18n.js). После первого запуска цены и тексты услуг живут в базе и правятся из /admin; портфолио и контакты читаются из этого файла при каждом запуске.",
+  "bot_name": "NEXORA AI",
+  "studio_name": "Nexora",
+  "site_url": "https://sajtor.com",
+  "contacts": {
+    "email": "nexora.ads111@gmail.com",
+    "phones": ["+380995228560", "+421950761194"],
+    "telegram": "https://t.me/sajtorweb",
+    "instagram": "https://instagram.com/vladislav.ads"
+  },
+  "location": {
+    "uk": "Братислава, Словаччина. Працюємо дистанційно.",
+    "ru": "Братислава, Словакия. Работаем дистанционно.",
+    "en": "Bratislava, Slovakia. We work remotely.",
+    "sk": "Bratislava, Slovensko. Pracujeme na diaľku."
+  },
+  "about": {
+    "uk": "{studio} — веб-студія. Створюємо лендинги, бізнес-сайти та інтернет-магазини: сучасний дизайн, швидке завантаження та продумана структура. Працюємо онлайн по всій Європі (Словаччина, Україна та інші країни), спілкуємось українською, англійською та словацькою.",
+    "ru": "{studio} — веб-студия. Создаём лендинги, бизнес-сайты и интернет-магазины: современный дизайн, быстрая загрузка и продуманная структура. Работаем онлайн по всей Европе (Словакия, Украина и другие страны), общаемся на украинском, английском и словацком.",
+    "en": "{studio} is a web studio. We build landing pages, business websites and online stores: modern design, fast loading and a well-thought-out structure. We work online across Europe (Slovakia, Ukraine and other countries) and communicate in Ukrainian, English and Slovak.",
+    "sk": "{studio} je webové štúdio. Vytvárame landing pages, firemné weby a e-shopy: moderný dizajn, rýchle načítanie a premyslená štruktúra. Pracujeme online po celej Európe (Slovensko, Ukrajina a ďalšie krajiny) a komunikujeme po ukrajinsky, anglicky a slovensky."
+  },
+  "highlights": {
+    "uk": ["Сучасний дизайн", "Адаптивність", "Швидке завантаження", "Продумана структура"],
+    "ru": ["Современный дизайн", "Адаптивность", "Быстрая загрузка", "Продуманная структура"],
+    "en": ["Modern design", "Responsive", "Fast loading", "Thoughtful structure"],
+    "sk": ["Moderný dizajn", "Responzívnosť", "Rýchle načítanie", "Premyslená štruktúra"]
+  },
+  "business_prompt_template": "You are the disclosed AI assistant of {studio} ({site}). Reply in the customer's language. Website services only: {services_line}. Ask one relevant question. Never invent prices, commitments or deadlines. Refer complex requests to the owner. Do not request sensitive information.",
+  "support_categories": ["site", "order", "tech", "coop", "other"],
+  "services": [
+    {
+      "id": "landing",
+      "sort": 1,
+      "price_from": 150,
+      "currency": "EUR",
+      "legacy_label": "landing",
+      "i18n": {
+        "uk": {"title": "Landing Page", "text": "Продаючий односторінковий сайт під одну послугу чи офер.", "items": ["Продаюча структура", "Адаптив", "Форма заявок", "Базове SEO"]},
+        "ru": {"title": "Landing Page", "text": "Продающий одностраничный сайт под одну услугу или оффер.", "items": ["Продающая структура", "Адаптив", "Форма заявок", "Базовое SEO"]},
+        "en": {"title": "Landing Page", "text": "A selling one-pager for a single offer or service.", "items": ["Selling structure", "Responsive", "Lead form", "Basic SEO"]},
+        "sk": {"title": "Landing Page", "text": "Predajná jednostránková stránka pre jednu službu alebo ponuku.", "items": ["Predajná štruktúra", "Responzívnosť", "Formulár na dopyty", "Základné SEO"]}
+      }
+    },
+    {
+      "id": "business",
+      "sort": 2,
+      "price_from": 300,
+      "currency": "EUR",
+      "legacy_label": "business website",
+      "i18n": {
+        "uk": {"title": "Business Website", "text": "Багатосторінковий сайт компанії з послугами та довірою.", "items": ["Кілька сторінок", "Сторінка послуг", "Форма зворотного звʼязку", "Мобільний UX"]},
+        "ru": {"title": "Business Website", "text": "Многостраничный сайт компании с услугами и доверием.", "items": ["Несколько страниц", "Страница услуг", "Форма обратной связи", "Мобильный UX"]},
+        "en": {"title": "Business Website", "text": "A multi-page company site with services and trust.", "items": ["Several pages", "Services page", "Feedback form", "Mobile UX"]},
+        "sk": {"title": "Business Website", "text": "Viacstránkový web firmy so službami a dôverou.", "items": ["Viac stránok", "Stránka služieb", "Kontaktný formulár", "Mobilné UX"]}
+      }
+    },
+    {
+      "id": "store",
+      "sort": 3,
+      "price_from": 600,
+      "currency": "EUR",
+      "legacy_label": "store",
+      "i18n": {
+        "uk": {"title": "Online Store", "text": "Інтернет-магазин з каталогом і зручним оформленням замовлення.", "items": ["Каталог", "Фільтри та сортування", "Кошик", "Інтеграції"]},
+        "ru": {"title": "Online Store", "text": "Интернет-магазин с каталогом и удобным оформлением заказа.", "items": ["Каталог", "Фильтры и сортировка", "Корзина", "Интеграции"]},
+        "en": {"title": "Online Store", "text": "A catalog store with a smooth checkout flow.", "items": ["Catalog", "Filters & sorting", "Cart", "Integrations"]},
+        "sk": {"title": "Online Store", "text": "E-shop s katalógom a pohodlným objednávaním.", "items": ["Katalóg", "Filtre a triedenie", "Košík", "Integrácie"]}
+      }
+    },
+    {
+      "id": "redesign",
+      "sort": 4,
+      "price_from": 100,
+      "currency": "EUR",
+      "legacy_label": "redesign",
+      "i18n": {
+        "uk": {"title": "Website Redesign", "text": "Оновлення існуючого сайту: вигляд, швидкість і структура.", "items": ["Новий дизайн", "Швидкість", "Перегляд структури", "UX"]},
+        "ru": {"title": "Website Redesign", "text": "Обновление существующего сайта: внешний вид, скорость и структура.", "items": ["Новый дизайн", "Скорость", "Пересмотр структуры", "UX"]},
+        "en": {"title": "Website Redesign", "text": "Refresh an existing site: look, speed and structure.", "items": ["New design", "Speed", "Structure review", "UX"]},
+        "sk": {"title": "Website Redesign", "text": "Obnova existujúceho webu: vzhľad, rýchlosť a štruktúra.", "items": ["Nový dizajn", "Rýchlosť", "Prehodnotenie štruktúry", "UX"]}
+      }
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "stroplook",
+      "name": "STROLOOK",
+      "url": "https://stroplook.sk",
+      "i18n": {
+        "uk": "Сайт будівельної компанії — довіра, послуги, заявки.",
+        "ru": "Сайт строительной компании — доверие, услуги, заявки.",
+        "en": "Construction company site — trust, services, leads.",
+        "sk": "Web stavebnej firmy — dôvera, služby, dopyty."
+      }
+    },
+    {
+      "id": "ukstav",
+      "name": "UKSTAV",
+      "url": "https://ukstav.sk",
+      "i18n": {
+        "uk": "Будівельні послуги з сильним мобільним UX.",
+        "ru": "Строительные услуги с сильным мобильным UX.",
+        "en": "Construction services with strong mobile UX.",
+        "sk": "Stavebné služby so silným mobilným UX."
+      }
+    },
+    {
+      "id": "dospreton",
+      "name": "DOSPRETON",
+      "url": "https://dospreton-stav.cz",
+      "i18n": {
+        "uk": "DOSPRETON s.r.o. — обкладання, ванні, будівельні роботи (Praha).",
+        "ru": "DOSPRETON s.r.o. — облицовка плиткой, ванные, строительные работы (Прага).",
+        "en": "DOSPRETON s.r.o. — tiling, bathrooms, construction (Prague).",
+        "sk": "DOSPRETON s.r.o. — obklady, kúpeľne, stavebné práce (Praha)."
+      }
+    },
+    {
+      "id": "diurdstav",
+      "name": "DIURDSTAV",
+      "url": "https://www.diurdstav.sk",
+      "i18n": {
+        "uk": "Будівельна компанія — послуги, портфоліо, заявки.",
+        "ru": "Строительная компания — услуги, портфолио, заявки.",
+        "en": "Construction company — services, portfolio, leads.",
+        "sk": "Stavebná firma — služby, portfólio, dopyty."
+      }
+    },
+    {
+      "id": "protile",
+      "name": "PROTILE",
+      "url": "https://protile.cz",
+      "i18n": {
+        "uk": "ProTile CZ s.r.o. — обкладання, підлогові покриття та оздоблювальні роботи (Praha).",
+        "ru": "ProTile CZ s.r.o. — облицовка плиткой, напольные покрытия и отделочные работы (Прага).",
+        "en": "ProTile CZ s.r.o. — tiling, flooring and finishing work (Prague).",
+        "sk": "ProTile CZ s.r.o. — obklady, dlažby a dokončovacie práce (Praha)."
+      }
+    }
+  ]
+}

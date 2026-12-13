@@ -1,16 +1,36 @@
+# Render Blueprint для NEXORA AI.
+# ВАЖНО: на тарифе Free диск временный — SQLite-файл теряется при каждом деплое/перезапуске.
+# Чтобы история, заявки и тикеты не пропадали, задайте DATABASE_URL на PostgreSQL (Neon, Supabase, Render Postgres)
+# или подключите постоянный диск и укажите DATABASE_URL=sqlite:////var/data/nexora.db.
 services:
   - type: web
     name: nexora-ai-bot
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
-    startCommand: gunicorn --timeout 60 main:app
+    # Раньше было: gunicorn --timeout 60 main:app. Теперь бот на aiogram 3 запускается сам (aiohttp-сервер на $PORT).
+    startCommand: python main.py
     healthCheckPath: /
     envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
       - key: BOT_TOKEN
         sync: false
+      - key: ADMIN_ID
+        sync: false
+      # Render генерирует base64-значение; бот сам приводит его к виду, допустимому для Telegram.
       - key: WEBHOOK_SECRET
         generateValue: true
+      # WEBHOOK_BASE_URL не нужен: на Render адрес берётся из RENDER_EXTERNAL_URL.
+      - key: BOT_MODE
+        value: auto
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-flash-latest
+      - key: DATABASE_URL
+        sync: false
+      # Совместимость с прежней версией (Telegram Business + OpenAI-совместимый API) — необязательные.
       - key: AI_API_URL
         sync: false
       - key: AI_API_KEY
